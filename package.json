@@ -161,7 +161,7 @@
     "win": {
       "target": [
         {
-          "target": "nsis",
+          "target": ["nsis:arm64", "nsis:x64"],
           "arch": [
             "x64",
             "arm64"
